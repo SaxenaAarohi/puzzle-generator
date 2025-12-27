@@ -1,0 +1,5 @@
+{
+  "name": "Puzzle Creator Pro",
+  "description": "A professional-grade web application to generate Word Search and Crossword puzzles, optimized for high-quality A4 printing.",
+  "requestFramePermissions": []
+}
